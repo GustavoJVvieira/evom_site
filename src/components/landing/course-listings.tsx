@@ -10,7 +10,7 @@ const mission = {
 const values = [
   {
     title: 'Inovação Contínua',
-    description: 'Buscamos incansavelmente as melhores tecnologias, incluindo IA, para garantir que sua plataforma de ensino esteja sempre à frente.',
+    description: 'Nossa IA aprimora a qualidade dos seus vídeos e gera e-books automaticamente, garantindo que sua plataforma de ensino esteja sempre à frente.',
     icon: Lightbulb,
   },
   {
