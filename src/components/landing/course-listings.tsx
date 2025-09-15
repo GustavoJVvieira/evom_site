@@ -1,103 +1,81 @@
-import Image from 'next/image';
-import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle } from '@/components/ui/card';
-import { Button } from '@/components/ui/button';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { BookOpen, Star, Users } from 'lucide-react';
+import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
+import { Target, Users, Handshake, Lightbulb, Zap } from 'lucide-react';
 
-const courses = [
+const mission = {
+  title: 'Nossa Missão',
+  description: 'Empoderar criadores de conteúdo, transformando seus conhecimentos e paixões em negócios digitais de sucesso. Fornecemos as ferramentas, a tecnologia e o suporte para que você possa focar no que faz de melhor: criar.',
+  icon: Target,
+};
+
+const values = [
   {
-    id: 1,
-    title: 'Mestrado em Marketing Digital',
-    description: 'Domine SEO, mídias sociais, marketing de conteúdo e muito mais para expandir qualquer negócio.',
-    instructor: 'Alex Johnson',
-    price: 'R$49,99',
-    imageId: 'course-1',
-    lessons: 25,
-    rating: 4.8,
-    students: 1200
+    title: 'Inovação Contínua',
+    description: 'Buscamos incansavelmente as melhores tecnologias, incluindo IA, para garantir que sua plataforma de ensino esteja sempre à frente.',
+    icon: Lightbulb,
   },
   {
-    id: 2,
-    title: 'Curso Completo de Desenvolvedor Web',
-    description: 'Aprenda a construir sites e aplicativos da web com HTML, CSS, JavaScript, React e muito mais.',
-    instructor: 'Maria Garcia',
-    price: 'R$89,99',
-    imageId: 'course-2',
-    lessons: 52,
-    rating: 4.9,
-    students: 3500
+    title: 'Parceria Verdadeira',
+    description: 'Seu sucesso é o nosso sucesso. Atuamos como parceiros, oferecendo suporte e insights para ajudar você a crescer.',
+    icon: Handshake,
   },
   {
-    id: 3,
-    title: 'Design Gráfico para Iniciantes',
-    description: 'Desbloqueie sua criatividade e aprenda os fundamentos do design gráfico com este curso.',
-    instructor: 'David Chen',
-    price: 'R$39,99',
-    imageId: 'course-3',
-    lessons: 18,
-    rating: 4.7,
-    students: 850
+    title: 'Autonomia para o Criador',
+    description: 'Você no controle. Oferecemos uma plataforma flexível onde sua marca, seu conteúdo e suas regras são a prioridade.',
+    icon: Users,
   },
   {
-    id: 4,
-    title: 'Ciência de Dados e Machine Learning',
-    description: 'Um guia completo para a ciência de dados, desde o básico de Python até modelos avançados de machine learning.',
-    instructor: 'Alex Johnson',
-    price: 'R$99,99',
-    imageId: 'course-4',
-    lessons: 45,
-    rating: 4.8,
-    students: 2100
+    title: 'Simplicidade e Poder',
+    description: 'Acreditamos que ferramentas poderosas não precisam ser complicadas. Nossa interface é intuitiva para que você crie sem barreiras.',
+    icon: Zap,
   },
 ];
 
-export function CourseListings() {
+export function MissionAndValues() {
   return (
-    <section id="courses" className="relative w-full py-20 md:py-32 bg-secondary/50 overflow-hidden">
-       <div className="absolute inset-0 z-0 opacity-20" style={{
-          background: 'radial-gradient(circle at center, hsl(var(--primary)) 0%, transparent 50%)',
-          animation: 'pulse 8s cubic-bezier(0.4, 0, 0.6, 1) infinite',
-        }}/>
+    <section id="mission" className="relative w-full py-20 md:py-32 bg-secondary/50 overflow-hidden">
+      <div className="absolute inset-0 z-0 opacity-20" style={{
+        background: 'radial-gradient(circle at center, hsl(var(--primary)) 0%, transparent 50%)',
+        animation: 'pulse 8s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+      }} />
       <div className="container relative z-10 mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">
-            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Exemplos</div>
-            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Inspire-se para o seu Próximo Curso</h2>
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Nosso Propósito</div>
+            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Construído para Criadores, por Criadores</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Veja exemplos de cursos de sucesso criados em nossa plataforma. O próximo pode ser o seu.
+              Entendemos a jornada do criador de conteúdo. É por isso que construímos a Evolanding com uma base sólida de valores que refletem nosso compromisso com o seu crescimento.
             </p>
           </div>
         </div>
-        <div className="mx-auto grid grid-cols-1 gap-6 py-12 sm:grid-cols-2 md:gap-8 lg:grid-cols-4">
-          {courses.map((course) => {
-            const image = PlaceHolderImages.find((img) => img.id === course.imageId);
-            return (
-              <Card key={course.id} className="bg-background/50 backdrop-blur-sm flex flex-col overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1 hover:shadow-primary/20">
-                {image && (
-                  <CardHeader className="p-0">
-                    <Image
-                      src={image.imageUrl}
-                      alt={image.description}
-                      width={600}
-                      height={400}
-                      className="aspect-video w-full object-cover"
-                      data-ai-hint={image.imageHint}
-                    />
-                  </CardHeader>
-                )}
-                <CardContent className="flex-1 p-6">
-                  <CardTitle className="mb-2 font-headline text-xl">{course.title}</CardTitle>
-                  <CardDescription className="mb-4 text-base">{course.description}</CardDescription>
-                  <div className="flex justify-between text-sm text-muted-foreground pt-2 border-t">
-                    <div className="flex items-center gap-1"><BookOpen className="w-4 h-4"/> {course.lessons} Lições</div>
-                    <div className="flex items-center gap-1"><Users className="w-4 h-4"/> {course.students.toLocaleString()}</div>
-                    <div className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400"/> {course.rating}</div>
-                  </div>
+
+        <div className="mx-auto grid gap-8 py-12 lg:grid-cols-1">
+            <Card className="bg-background/50 backdrop-blur-sm text-center">
+                <CardHeader>
+                    <div className="mx-auto flex h-16 w-16 items-center justify-center rounded-full bg-primary/10 mb-4">
+                        <mission.icon className="h-8 w-8 text-primary" />
+                    </div>
+                    <CardTitle className="font-headline text-2xl">{mission.title}</CardTitle>
+                </CardHeader>
+                <CardContent>
+                    <p className="text-lg max-w-3xl mx-auto text-muted-foreground">{mission.description}</p>
                 </CardContent>
-                <CardFooter className="p-6 pt-0 flex justify-between items-center">
-                  <div className="text-2xl font-bold">{course.price}</div>
-                  <Button>Ver Detalhes</Button>
-                </CardFooter>
+            </Card>
+        </div>
+        
+        <div className="mx-auto grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4">
+          {values.map((value) => {
+            const Icon = value.icon;
+            return (
+              <Card key={value.title} className="bg-background/50 backdrop-blur-sm text-center flex flex-col transition-all hover:shadow-lg hover:-translate-y-1 hover:shadow-primary/20">
+                <CardHeader className="items-center">
+                    <div className="flex h-12 w-12 items-center justify-center rounded-full bg-primary/10">
+                        <Icon className="h-6 w-6 text-primary" />
+                    </div>
+                    <CardTitle className="font-headline text-xl pt-2">{value.title}</CardTitle>
+                </CardHeader>
+                <CardContent className="flex-1">
+                  <p className="text-muted-foreground">{value.description}</p>
+                </CardContent>
               </Card>
             );
           })}

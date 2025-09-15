@@ -8,7 +8,7 @@ import { Menu } from "lucide-react";
 
 export function Header() {
   const navLinks = [
-    { href: "#courses", label: "Inspiração" },
+    { href: "#mission", label: "Missão" },
     { href: "#instructors", label: "Criadores" },
     { href: "#faq", label: "FAQ" },
   ];

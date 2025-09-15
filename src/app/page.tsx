@@ -1,6 +1,6 @@
 import { Header } from '@/components/landing/header';
 import { Hero } from '@/components/landing/hero';
-import { CourseListings } from '@/components/landing/course-listings';
+import { MissionAndValues } from '@/components/landing/course-listings';
 import { AICourseSuggestion } from '@/components/landing/ai-course-suggestion';
 import { Testimonials } from '@/components/landing/testimonials';
 import { Instructors } from '@/components/landing/instructors';
@@ -13,7 +13,7 @@ export default function Home() {
       <Header />
       <main className="flex-1">
         <Hero />
-        <CourseListings />
+        <MissionAndValues />
         <AICourseSuggestion />
         <Testimonials />
         <Instructors />
