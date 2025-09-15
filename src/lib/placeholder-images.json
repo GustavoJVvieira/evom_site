@@ -1,3 +1,70 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero-image",
+      "description": "A person learning on a laptop in a bright, modern environment.",
+      "imageUrl": "https://picsum.photos/seed/hero/1200/800",
+      "imageHint": "learning laptop"
+    },
+    {
+      "id": "course-1",
+      "description": "Thumbnail for a digital marketing course.",
+      "imageUrl": "https://picsum.photos/seed/course1/600/400",
+      "imageHint": "digital marketing"
+    },
+    {
+      "id": "course-2",
+      "description": "Thumbnail for a web development course.",
+      "imageUrl": "https://picsum.photos/seed/course2/600/400",
+      "imageHint": "web development"
+    },
+    {
+      "id": "course-3",
+      "description": "Thumbnail for a graphic design course.",
+      "imageUrl": "https://picsum.photos/seed/course3/600/400",
+      "imageHint": "graphic design"
+    },
+    {
+      "id": "course-4",
+      "description": "Thumbnail for a data science course.",
+      "imageUrl": "https://picsum.photos/seed/course4/600/400",
+      "imageHint": "data science"
+    },
+    {
+      "id": "testimonial-1",
+      "description": "Avatar for a student named Jane Doe.",
+      "imageUrl": "https://picsum.photos/seed/avatar1/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "testimonial-2",
+      "description": "Avatar for a student named John Smith.",
+      "imageUrl": "https://picsum.photos/seed/avatar2/100/100",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "testimonial-3",
+      "description": "Avatar for a student named Emily White.",
+      "imageUrl": "https://picsum.photos/seed/avatar3/100/100",
+      "imageHint": "person smiling"
+    },
+    {
+      "id": "instructor-1",
+      "description": "Photo of instructor Alex Johnson.",
+      "imageUrl": "https://picsum.photos/seed/instructor1/400/400",
+      "imageHint": "professional teacher"
+    },
+    {
+      "id": "instructor-2",
+      "description": "Photo of instructor Maria Garcia.",
+      "imageUrl": "https://picsum.photos/seed/instructor2/400/400",
+      "imageHint": "expert speaker"
+    },
+    {
+      "id": "instructor-3",
+      "description": "Photo of instructor David Chen.",
+      "imageUrl": "https://picsum.photos/seed/instructor3/400/400",
+      "imageHint": "mentor smiling"
+    }
+  ]
 }
