@@ -7,28 +7,28 @@ import { Star } from "lucide-react";
 const testimonials = [
   {
     id: 1,
-    name: "Jane Doe",
-    handle: "@janedoe",
-    course: "Mestrado em Marketing Digital",
-    text: "Esta plataforma é um divisor de águas. Os cursos são de primeira linha e os instrutores são especialistas do setor. Aprendi muito e já vejo um grande impacto na minha carreira.",
+    name: "Julia Fernandes",
+    handle: "@julia.fit",
+    course: "Comunidade Fit+",
+    text: "Minha receita mais que dobrou em 3 meses! A Evom me deu as ferramentas para criar uma comunidade engajada e monetizar meu conteúdo de forma que eu nunca imaginei ser possível.",
     avatarId: "testimonial-1",
     rating: 5,
   },
   {
     id: 2,
-    name: "John Smith",
-    handle: "@johnsmith",
-    course: "Curso Completo de Desenvolvedor Web",
-    text: "Eu passei de nenhum conhecimento de programação para construir meus próprios aplicativos da web. A Evolanding forneceu o roteiro perfeito. Altamente recomendado para aspirantes a desenvolvedores!",
+    name: "Marcos Andrade",
+    handle: "@cripto.marcos",
+    course: "Mestres do Bitcoin",
+    text: "Eu tinha o conhecimento, mas não sabia como transformar em um produto. A plataforma simplificou tudo. Hoje, tenho uma comunidade fiel que paga para aprender comigo.",
     avatarId: "testimonial-2",
     rating: 5,
   },
   {
     id: 3,
-    name: "Emily White",
-    handle: "@emilywhite",
-    course: "Design Gráfico para Iniciantes",
-    text: "A comunidade e o suporte são incríveis. Sempre que eu tinha uma pergunta, um instrutor ou colega estava lá para ajudar. O conteúdo é prático e fácil de seguir.",
+    name: "Beatriz Costa",
+    handle: "@bia.gourmet",
+    course: "Segredos da Confeitaria",
+    text: "O que mais me impressionou foi o engajamento. Meus seguidores viraram alunos e criamos um ambiente de troca incrível. O faturamento extra foi uma consequência natural.",
     avatarId: "testimonial-3",
     rating: 5,
   },
@@ -45,9 +45,9 @@ export function Testimonials() {
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-3">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Depoimentos</div>
-            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Amado por Criadores do Mundo Inteiro</h2>
+            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Receita, Comunidade e Reconhecimento.</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
-              Não acredite apenas na nossa palavra. Veja o que os criadores de conteúdo têm a dizer.
+              Veja como influenciadores como você estão transformando seguidores em uma comunidade fiel e aumentando drasticamente seu faturamento com a Evom.
             </p>
           </div>
         </div>
