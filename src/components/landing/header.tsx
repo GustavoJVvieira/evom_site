@@ -32,8 +32,9 @@ export function Header() {
         </nav>
 
         <div className="hidden md:flex items-center gap-2">
-          <Button variant="ghost">Entrar</Button>
-          <Button>Comece a Criar</Button>
+          <Button asChild>
+            <Link href="#contact">Entrar em Contato</Link>
+          </Button>
         </div>
 
         <div className="md:hidden">
@@ -59,8 +60,9 @@ export function Header() {
                   ))}
                 </nav>
                 <div className="flex flex-col gap-4">
-                    <Button variant="ghost">Entrar</Button>
-                    <Button>Comece a Criar</Button>
+                    <Button asChild>
+                      <Link href="#contact">Entrar em Contato</Link>
+                    </Button>
                 </div>
               </div>
             </SheetContent>
