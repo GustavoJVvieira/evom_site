@@ -8,8 +8,8 @@ import { Menu } from "lucide-react";
 
 export function Header() {
   const navLinks = [
-    { href: "#courses", label: "Courses" },
-    { href: "#instructors", label: "Instructors" },
+    { href: "#courses", label: "Cursos" },
+    { href: "#instructors", label: "Instrutores" },
     { href: "#faq", label: "FAQ" },
   ];
 
@@ -31,8 +31,8 @@ export function Header() {
         </nav>
 
         <div className="hidden md:flex items-center gap-4">
-          <Button variant="ghost">Log In</Button>
-          <Button>Sign Up</Button>
+          <Button variant="ghost">Entrar</Button>
+          <Button>Inscrever-se</Button>
         </div>
 
         <div className="md:hidden">
@@ -40,7 +40,7 @@ export function Header() {
             <SheetTrigger asChild>
               <Button variant="outline" size="icon">
                 <Menu className="h-6 w-6" />
-                <span className="sr-only">Toggle navigation menu</span>
+                <span className="sr-only">Alternar menu de navegação</span>
               </Button>
             </SheetTrigger>
             <SheetContent side="right">
@@ -58,8 +58,8 @@ export function Header() {
                   ))}
                 </nav>
                 <div className="flex flex-col gap-4">
-                    <Button variant="ghost">Log In</Button>
-                    <Button>Sign Up</Button>
+                    <Button variant="ghost">Entrar</Button>
+                    <Button>Inscrever-se</Button>
                 </div>
               </div>
             </SheetContent>

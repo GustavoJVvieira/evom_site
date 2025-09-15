@@ -7,10 +7,10 @@ import { BookOpen, Star, Users } from 'lucide-react';
 const courses = [
   {
     id: 1,
-    title: 'Digital Marketing Masterclass',
-    description: 'Master SEO, social media, content marketing and more to grow any business.',
+    title: 'Mestrado em Marketing Digital',
+    description: 'Domine SEO, mídias sociais, marketing de conteúdo e muito mais para expandir qualquer negócio.',
     instructor: 'Alex Johnson',
-    price: '$49.99',
+    price: 'R$49,99',
     imageId: 'course-1',
     lessons: 25,
     rating: 4.8,
@@ -18,10 +18,10 @@ const courses = [
   },
   {
     id: 2,
-    title: 'The Complete Web Developer Course',
-    description: 'Learn to build websites and web apps with HTML, CSS, JavaScript, React, and more.',
+    title: 'Curso Completo de Desenvolvedor Web',
+    description: 'Aprenda a construir sites e aplicativos da web com HTML, CSS, JavaScript, React e muito mais.',
     instructor: 'Maria Garcia',
-    price: '$89.99',
+    price: 'R$89,99',
     imageId: 'course-2',
     lessons: 52,
     rating: 4.9,
@@ -29,10 +29,10 @@ const courses = [
   },
   {
     id: 3,
-    title: 'Graphic Design for Beginners',
-    description: 'Unlock your creativity and learn the fundamentals of graphic design with this course.',
+    title: 'Design Gráfico para Iniciantes',
+    description: 'Desbloqueie sua criatividade e aprenda os fundamentos do design gráfico com este curso.',
     instructor: 'David Chen',
-    price: '$39.99',
+    price: 'R$39,99',
     imageId: 'course-3',
     lessons: 18,
     rating: 4.7,
@@ -40,10 +40,10 @@ const courses = [
   },
   {
     id: 4,
-    title: 'Data Science & Machine Learning',
-    description: 'A comprehensive guide to data science, from Python basics to advanced machine learning models.',
+    title: 'Ciência de Dados e Machine Learning',
+    description: 'Um guia completo para a ciência de dados, desde o básico de Python até modelos avançados de machine learning.',
     instructor: 'Alex Johnson',
-    price: '$99.99',
+    price: 'R$99,99',
     imageId: 'course-4',
     lessons: 45,
     rating: 4.8,
@@ -57,9 +57,9 @@ export function CourseListings() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Our Featured Courses</h2>
+            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Nossos Cursos em Destaque</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Explore our curated selection of high-quality courses designed to help you achieve your goals.
+              Explore nossa seleção de cursos de alta qualidade, projetados para ajudá-lo a alcançar seus objetivos.
             </p>
           </div>
         </div>
@@ -84,14 +84,14 @@ export function CourseListings() {
                   <CardTitle className="mb-2">{course.title}</CardTitle>
                   <CardDescription className="mb-4">{course.description}</CardDescription>
                   <div className="flex justify-between text-sm text-muted-foreground">
-                    <div className="flex items-center gap-1"><BookOpen className="w-4 h-4"/> {course.lessons} Lessons</div>
+                    <div className="flex items-center gap-1"><BookOpen className="w-4 h-4"/> {course.lessons} Lições</div>
                     <div className="flex items-center gap-1"><Users className="w-4 h-4"/> {course.students.toLocaleString()}</div>
                     <div className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400"/> {course.rating}</div>
                   </div>
                 </CardContent>
                 <CardFooter className="p-6 pt-0 flex justify-between items-center">
                   <div className="text-2xl font-bold">{course.price}</div>
-                  <Button variant="outline">Enroll Now</Button>
+                  <Button variant="outline">Inscreva-se Agora</Button>
                 </CardFooter>
               </Card>
             );

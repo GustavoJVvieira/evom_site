@@ -8,24 +8,24 @@ const testimonials = [
   {
     id: 1,
     name: "Jane Doe",
-    course: "Digital Marketing Masterclass",
-    text: "This platform is a game-changer. The courses are top-notch, and the instructors are industry experts. I've learned so much and already see a huge impact on my career.",
+    course: "Mestrado em Marketing Digital",
+    text: "Esta plataforma é um divisor de águas. Os cursos são de primeira linha e os instrutores são especialistas do setor. Aprendi muito e já vejo um grande impacto na minha carreira.",
     avatarId: "testimonial-1",
     rating: 5,
   },
   {
     id: 2,
     name: "John Smith",
-    course: "The Complete Web Developer Course",
-    text: "I went from zero coding knowledge to building my own web applications. Evolanding provided the perfect roadmap. Highly recommended for aspiring developers!",
+    course: "Curso Completo de Desenvolvedor Web",
+    text: "Eu passei de nenhum conhecimento de programação para construir meus próprios aplicativos da web. A Evolanding forneceu o roteiro perfeito. Altamente recomendado para aspirantes a desenvolvedores!",
     avatarId: "testimonial-2",
     rating: 5,
   },
   {
     id: 3,
     name: "Emily White",
-    course: "Graphic Design for Beginners",
-    text: "The community and support are incredible. Whenever I had a question, an instructor or fellow student was there to help. The content is practical and easy to follow.",
+    course: "Design Gráfico para Iniciantes",
+    text: "A comunidade e o suporte são incríveis. Sempre que eu tinha uma pergunta, um instrutor ou colega estava lá para ajudar. O conteúdo é prático e fácil de seguir.",
     avatarId: "testimonial-3",
     rating: 5,
   },
@@ -37,9 +37,9 @@ export function Testimonials() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Loved by Learners Worldwide</h2>
+            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Amado por Alunos do Mundo Inteiro</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
-              Don't just take our word for it. Here's what our students have to say.
+              Não acredite apenas na nossa palavra. Veja o que nossos alunos têm a dizer.
             </p>
           </div>
         </div>

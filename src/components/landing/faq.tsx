@@ -7,24 +7,24 @@ import {
 
 const faqs = [
   {
-    question: "What is Evolanding?",
-    answer: "Evolanding is an online learning platform that offers a wide range of courses taught by industry experts. Our mission is to make high-quality education accessible to everyone, everywhere.",
+    question: "O que é Evolanding?",
+    answer: "Evolanding é uma plataforma de aprendizado online que oferece uma ampla gama de cursos ministrados por especialistas do setor. Nossa missão é tornar a educação de alta qualidade acessível a todos, em qualquer lugar.",
   },
   {
-    question: "Are there any prerequisites for the courses?",
-    answer: "Most of our beginner-level courses have no prerequisites. For more advanced courses, the required prior knowledge will be listed on the course description page. Our AI Course Suggestion tool can also help you find the right starting point.",
+    question: "Existem pré-requisitos para os cursos?",
+    answer: "A maioria dos nossos cursos de nível iniciante não tem pré-requisitos. Para cursos mais avançados, o conhecimento prévio necessário será listado na página de descrição do curso. Nossa ferramenta de Sugestão de Curso por IA também pode ajudá-lo a encontrar o ponto de partida certo.",
   },
   {
-    question: "Can I get a refund if I'm not satisfied?",
-    answer: "Yes, we offer a 30-day money-back guarantee on all our courses. If you're not satisfied for any reason, you can request a full refund within 30 days of purchase.",
+    question: "Posso obter um reembolso se não estiver satisfeito?",
+    answer: "Sim, oferecemos uma garantia de devolução do dinheiro em 30 dias para todos os nossos cursos. Se você não estiver satisfeito por qualquer motivo, pode solicitar um reembolso total no prazo de 30 dias após a compra.",
   },
   {
-    question: "Do I get a certificate upon completion?",
-    answer: "Yes, upon successful completion of any course, you will receive a verifiable certificate that you can share on your resume, LinkedIn profile, or with your employer.",
+    question: "Recebo um certificado após a conclusão?",
+    answer: "Sim, após a conclusão bem-sucedida de qualquer curso, você receberá um certificado verificável que pode compartilhar em seu currículo, perfil do LinkedIn ou com seu empregador.",
   },
   {
-    question: "How long do I have access to the courses?",
-    answer: "Once you purchase a course, you get lifetime access to it. You can learn at your own pace and revisit the material anytime you want.",
+    question: "Por quanto tempo tenho acesso aos cursos?",
+    answer: "Depois de comprar um curso, você obtém acesso vitalício a ele. Você pode aprender no seu próprio ritmo e revisitar o material sempre que quiser.",
   },
 ];
 
@@ -35,9 +35,9 @@ export function Faq() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Frequently Asked Questions</h2>
+            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Perguntas Frequentes</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
-              Have questions? We've got answers.
+              Tem perguntas? Nós temos as respostas.
             </p>
           </div>
         </div>

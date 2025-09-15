@@ -8,22 +8,22 @@ const instructors = [
   {
     id: 1,
     name: 'Alex Johnson',
-    title: 'Lead Marketing Strategist',
-    bio: 'Alex has over 10 years of experience in digital marketing and has helped multiple Fortune 500 companies scale their online presence.',
+    title: 'Estrategista de Marketing Líder',
+    bio: 'Alex tem mais de 10 anos de experiência em marketing digital e ajudou várias empresas da Fortune 500 a escalar sua presença online.',
     imageId: 'instructor-1',
   },
   {
     id: 2,
     name: 'Maria Garcia',
-    title: 'Senior Software Engineer',
-    bio: 'Maria is a full-stack developer with a passion for teaching. She specializes in JavaScript frameworks and has built applications used by millions.',
+    title: 'Engenheira de Software Sênior',
+    bio: 'Maria é uma desenvolvedora full-stack com paixão por ensinar. Ela é especialista em frameworks JavaScript e construiu aplicativos usados por milhões.',
     imageId: 'instructor-2',
   },
   {
     id: 3,
     name: 'David Chen',
-    title: 'Principal Designer at Studio G',
-    bio: "David's work blends artistry with user-centric design principles. He has led design teams for major tech companies and startups alike.",
+    title: 'Designer Principal no Studio G',
+    bio: "O trabalho de David combina arte com princípios de design centrados no usuário. Ele liderou equipes de design para grandes empresas de tecnologia e startups.",
     imageId: 'instructor-3',
   },
 ];
@@ -34,9 +34,9 @@ export function Instructors() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-2">
-            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Learn from the Best</h2>
+            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Aprenda com os Melhores</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
-              Our instructors are industry leaders with years of real-world experience.
+              Nossos instrutores são líderes do setor com anos de experiência no mundo real.
             </p>
           </div>
         </div>

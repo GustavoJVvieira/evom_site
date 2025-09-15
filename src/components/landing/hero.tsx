@@ -1,42 +1,53 @@
 import Image from 'next/image';
 import { Button } from '@/components/ui/button';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { ArrowRight } from 'lucide-react';
+import { Clapperboard, PlayCircle } from 'lucide-react';
 
 export function Hero() {
   const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-image');
 
   return (
-    <section className="w-full py-12 md:py-24 lg:py-32 xl:py-48">
-      <div className="container px-4 md:px-6">
+    <section className="relative w-full overflow-hidden py-20 md:py-32 lg:py-40">
+      <div className="absolute inset-0 z-0 opacity-10">
+        <Clapperboard className="absolute -left-16 -top-16 h-64 w-64 animate-pulse text-primary/50" />
+        <PlayCircle className="absolute -right-20 bottom-0 h-80 w-80 animate-pulse text-accent/50 delay-1000" />
+      </div>
+      <div className="container relative z-10 px-4 md:px-6">
         <div className="grid gap-6 lg:grid-cols-[1fr_550px] lg:gap-12 xl:grid-cols-[1fr_650px]">
           <div className="flex flex-col justify-center space-y-4">
-            <div className="space-y-2">
+            <div className="space-y-4">
               <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none">
-                Transform Your Future with Evolanding
+                Eleve seu Conteúdo. Conecte-se com seu Público.
               </h1>
               <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                Access world-class courses and unlock your potential. Join thousands of learners on their journey to success.
+                A plataforma definitiva para influenciadores. Transforme seus vídeos em uma carreira de sucesso. Junte-se a criadores que estão redefinindo o futuro do conteúdo.
               </p>
             </div>
             <div className="flex flex-col gap-2 min-[400px]:flex-row">
               <Button size="lg" className="group">
-                Explore Courses <ArrowRight className="ml-2 h-5 w-5 transition-transform group-hover:translate-x-1" />
+                Comece a Criar <PlayCircle className="ml-2 h-5 w-5 transition-transform group-hover:scale-110" />
               </Button>
               <Button variant="outline" size="lg">
-                Learn More
+                Veja como Funciona
               </Button>
             </div>
           </div>
           {heroImage && (
-            <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
-              width={650}
-              height={450}
-              className="mx-auto aspect-video overflow-hidden rounded-xl object-cover sm:w-full"
-              data-ai-hint={heroImage.imageHint}
-            />
+            <div className="relative group">
+              <Image
+                src={heroImage.imageUrl}
+                alt={heroImage.description}
+                width={650}
+                height={450}
+                className="mx-auto aspect-video overflow-hidden rounded-xl object-cover sm:w-full transition-transform duration-500 group-hover:scale-105"
+                data-ai-hint={heroImage.imageHint}
+              />
+              <div className="absolute inset-0 bg-gradient-to-t from-black/20 to-transparent rounded-xl"></div>
+              <div className="absolute bottom-4 left-4 text-white">
+                <h3 className="font-bold">Seu Estúdio Virtual</h3>
+                <p className="text-sm">Produza conteúdo de alta qualidade.</p>
+              </div>
+            </div>
           )}
         </div>
       </div>
