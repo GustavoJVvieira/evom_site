@@ -11,6 +11,7 @@ export function Header() {
     { href: "#mission", label: "Missão" },
     { href: "#instructors", label: "Criadores" },
     { href: "#faq", label: "FAQ" },
+    { href: "#contact", label: "Contato" },
   ];
 
   return (

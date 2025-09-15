@@ -6,6 +6,7 @@ import { Testimonials } from '@/components/landing/testimonials';
 import { Instructors } from '@/components/landing/instructors';
 import { Faq } from '@/components/landing/faq';
 import { Footer } from '@/components/landing/footer';
+import { Contact } from '@/components/landing/contact';
 
 export default function Home() {
   return (
@@ -18,6 +19,7 @@ export default function Home() {
         <AICourseSuggestion />
         <Testimonials />
         <Faq />
+        <Contact />
       </main>
       <Footer />
     </div>
