@@ -1,16 +1,17 @@
-import Image from 'next/image';
 import { Button } from '@/components/ui/button';
-import { PlaceHolderImages } from '@/lib/placeholder-images';
-import { PlayCircle, Zap } from 'lucide-react';
+import { Zap } from 'lucide-react';
 
 export function Hero() {
-  const heroImage = PlaceHolderImages.find((img) => img.id === 'hero-image');
 
   return (
     <section className="relative w-full overflow-hidden">
-      <div className="absolute inset-0 z-0 opacity-10 bg-grid-slate-900 [mask-image:linear-gradient(to_bottom,white,transparent,transparent)]"></div>
-      <div className="container relative z-10 px-4 md:px-6 py-20 md:py-32">
-        <div className="max-w-3xl mx-auto text-center space-y-6">
+      <div className="absolute inset-0 z-0 opacity-30" style={{
+        background: 'linear-gradient(90deg, hsl(var(--primary) / 0.5), hsl(var(--primary) / 0.2), transparent)',
+        backgroundSize: '200% 200%',
+        animation: 'background-pan 10s ease-in-out infinite',
+      }}/>
+      <div className="container relative z-10 px-4 md:px-6 py-24 md:py-40">
+        <div className="max-w-4xl mx-auto text-center space-y-6">
           <div className="inline-block rounded-full bg-primary/10 px-4 py-2 text-sm font-medium text-primary">
             A Plataforma Definitiva para Criadores
           </div>
@@ -29,20 +30,6 @@ export function Hero() {
             </Button>
           </div>
         </div>
-        {heroImage && (
-          <div className="relative mt-16 max-w-5xl mx-auto">
-             <div className="absolute -inset-1 bg-gradient-to-r from-primary to-accent rounded-lg blur opacity-25 group-hover:opacity-100 transition duration-1000 group-hover:duration-200"></div>
-            <Image
-              src={heroImage.imageUrl}
-              alt={heroImage.description}
-              width={1200}
-              height={675}
-              className="relative mx-auto aspect-video overflow-hidden rounded-xl object-cover sm:w-full border shadow-2xl shadow-primary/20"
-              data-ai-hint={heroImage.imageHint}
-              priority
-            />
-          </div>
-        )}
       </div>
     </section>
   );
