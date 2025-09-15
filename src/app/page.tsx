@@ -14,9 +14,9 @@ export default function Home() {
       <main className="flex-1">
         <Hero />
         <MissionAndValues />
+        <Instructors />
         <AICourseSuggestion />
         <Testimonials />
-        <Instructors />
         <Faq />
       </main>
       <Footer />
