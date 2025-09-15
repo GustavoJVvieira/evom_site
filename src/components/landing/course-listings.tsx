@@ -53,8 +53,12 @@ const courses = [
 
 export function CourseListings() {
   return (
-    <section id="courses" className="w-full py-20 md:py-32 bg-secondary/50">
-      <div className="container mx-auto px-4 md:px-6">
+    <section id="courses" className="relative w-full py-20 md:py-32 bg-secondary/50 overflow-hidden">
+       <div className="absolute inset-0 z-0 opacity-20" style={{
+          background: 'radial-gradient(circle at center, hsl(var(--primary)) 0%, transparent 50%)',
+          animation: 'pulse 8s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+        }}/>
+      <div className="container relative z-10 mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-3">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Exemplos</div>

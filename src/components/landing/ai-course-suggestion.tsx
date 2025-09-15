@@ -37,8 +37,12 @@ export function AICourseSuggestion() {
   };
 
   return (
-    <section id="ai-suggester" className="w-full py-20 md:py-32">
-      <div className="container mx-auto px-4 md:px-6">
+    <section id="ai-suggester" className="relative w-full py-20 md:py-32 overflow-hidden">
+      <div className="absolute inset-0 z-0 opacity-20" style={{
+        background: 'radial-gradient(circle at center, hsl(var(--primary)) 0%, transparent 50%)',
+        animation: 'pulse 8s cubic-bezier(0.4, 0, 0.6, 1) infinite',
+      }}/>
+      <div className="container relative z-10 mx-auto px-4 md:px-6">
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="space-y-4">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Nossa IA</div>
