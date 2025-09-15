@@ -24,9 +24,9 @@ const SuggestCoursesInputSchema = z.object({
 export type SuggestCoursesInput = z.infer<typeof SuggestCoursesInputSchema>;
 
 const SuggestCoursesOutputSchema = z.object({
-  suggestedCourses: z
-    .array(z.string())
-    .describe('An array of suggested course titles based on the users interests and professional goals.'),
+  title: z.string().describe('Um título de curso atraente e direto ao ponto.'),
+  description: z.string().describe('Uma breve descrição do curso, destacando o público-alvo e o que eles aprenderão.'),
+  nextStep: z.string().describe('A chamada para a próxima ação, que será sempre "Para estruturar os módulos e o conteúdo detalhado, o próximo passo é conversar com um de nossos especialistas EvoM."'),
 });
 export type SuggestCoursesOutput = z.infer<typeof SuggestCoursesOutputSchema>;
 
@@ -38,12 +38,15 @@ const prompt = ai.definePrompt({
   name: 'suggestCoursesPrompt',
   input: {schema: SuggestCoursesInputSchema},
   output: {schema: SuggestCoursesOutputSchema},
-  prompt: `You are an AI course suggestion tool.  You will suggest courses to the user based on their interests and professional goals. Do not suggest more than 5 courses.
+  prompt: `Você é um especialista em criação de cursos online para a plataforma Evolanding. Sua tarefa é ajudar criadores de conteúdo a dar o primeiro passo no desenvolvimento de um novo curso. Responda sempre em português do Brasil.
 
-Interests: {{{interests}}}
-Professional Goals: {{{professionalGoals}}}
+Com base nos interesses e objetivos do usuário, você irá gerar uma ideia inicial para um curso, incluindo um título e uma breve descrição.
 
-Courses:`,
+Após fornecer a ideia, você SEMPRE deve instruir o usuário a falar com um especialista da EvoM para continuar o desenvolvimento.
+
+Interesses do usuário: {{{interests}}}
+Objetivos profissionais do usuário: {{{professionalGoals}}}
+`,
 });
 
 const suggestCoursesFlow = ai.defineFlow(

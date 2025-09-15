@@ -7,11 +7,11 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Loader2, WandSparkles } from 'lucide-react';
-import { suggestCourses, SuggestCoursesInput } from '@/ai/ai-course-suggestion';
+import { suggestCourses, SuggestCoursesInput, SuggestCoursesOutput } from '@/ai/ai-course-suggestion';
 
 export function AICourseSuggestion() {
   const [loading, setLoading] = useState(false);
-  const [result, setResult] = useState<string[] | null>(null);
+  const [result, setResult] = useState<SuggestCoursesOutput | { error: string } | null>(null);
   const [interests, setInterests] = useState('');
   const [goal, setGoal] = useState('');
 
@@ -27,10 +27,10 @@ export function AICourseSuggestion() {
 
     try {
       const response = await suggestCourses(input);
-      setResult(response.suggestedCourses);
+      setResult(response);
     } catch (error) {
       console.error("Error fetching course suggestions:", error);
-      setResult(["Desculpe, não foi possível obter sugestões no momento."]);
+      setResult({ error: "Desculpe, não foi possível obter sugestões no momento." });
     } finally {
       setLoading(false);
     }
@@ -94,17 +94,24 @@ export function AICourseSuggestion() {
               </form>
               <div className="mt-6 min-h-[120px] rounded-lg border border-dashed border-border p-4 flex items-center justify-center">
                 {loading && <Loader2 className="h-12 w-12 animate-spin text-primary" />}
-                {result && (
-                  <div className="text-left space-y-2 w-full">
-                    <h3 className="font-semibold text-center text-primary">Nossas Recomendações:</h3>
-                    <ul className="list-disc list-inside text-muted-foreground space-y-1">
-                      {result.map((course, index) => <li key={index}>{course}</li>)}
-                    </ul>
+                {result && 'error' in result && (
+                  <div className="text-center text-destructive">{result.error}</div>
+                )}
+                {result && 'title' in result && (
+                  <div className="text-left space-y-3 w-full">
+                    <h3 className="font-semibold text-center text-primary text-lg">Recomendação da IA:</h3>
+                    <div>
+                        <h4 className="font-bold">{result.title}</h4>
+                        <p className="text-muted-foreground">{result.description}</p>
+                    </div>
+                    <div className="border-t border-dashed pt-3">
+                        <p className="font-semibold text-sm">{result.nextStep}</p>
+                    </div>
                   </div>
                 )}
                 {!loading && !result && (
                   <div className="text-center text-muted-foreground">
-                    <p>Suas sugestões de cursos personalizadas aparecerão aqui.</p>
+                    <p>Sua sugestão de curso personalizada aparecerá aqui.</p>
                   </div>
                 )}
               </div>
