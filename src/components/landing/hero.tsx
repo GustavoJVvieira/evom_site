@@ -5,10 +5,9 @@ export function Hero() {
 
   return (
     <section className="relative w-full overflow-hidden">
-      <div className="absolute inset-0 z-0 opacity-30" style={{
-        background: 'linear-gradient(90deg, hsl(var(--primary) / 0.5), hsl(var(--primary) / 0.2), transparent)',
-        backgroundSize: '200% 200%',
-        animation: 'background-pan 10s ease-in-out infinite',
+      <div className="absolute inset-0 z-0 opacity-20" style={{
+        background: 'radial-gradient(circle at center, hsl(var(--primary)) 0%, transparent 50%)',
+        animation: 'pulse 8s cubic-bezier(0.4, 0, 0.6, 1) infinite',
       }}/>
       <div className="container relative z-10 px-4 md:px-6 py-24 md:py-40">
         <div className="max-w-4xl mx-auto text-center space-y-6">
