@@ -37,7 +37,7 @@ const testimonials = [
 export function Testimonials() {
   return (
     <section id="testimonials" className="w-full py-20 md:py-32 bg-secondary/50">
-      <div className="container px-4 md:px-6">
+      <div className="container mx-auto px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
           <div className="space-y-3">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Depoimentos</div>

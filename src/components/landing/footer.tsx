@@ -8,7 +8,7 @@ import Link from "next/link";
 export function Footer() {
   return (
     <footer className="w-full bg-card border-t">
-      <div className="container px-4 md:px-6 py-12">
+      <div className="container mx-auto px-4 md:px-6 py-12">
         <div className="grid gap-8 lg:grid-cols-4">
           <div className="space-y-4 lg:col-span-1">
             <Logo />

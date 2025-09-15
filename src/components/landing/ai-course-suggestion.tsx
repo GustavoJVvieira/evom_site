@@ -38,7 +38,7 @@ export function AICourseSuggestion() {
 
   return (
     <section id="ai-suggester" className="w-full py-20 md:py-32">
-      <div className="container px-4 md:px-6">
+      <div className="container mx-auto px-4 md:px-6">
         <div className="grid gap-10 lg:grid-cols-2 lg:gap-16">
           <div className="space-y-4">
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Nossa IA</div>
