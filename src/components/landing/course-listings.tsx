@@ -43,7 +43,7 @@ export function MissionAndValues() {
             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Nosso Propósito</div>
             <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Construído para Criadores, por Criadores</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Entendemos a jornada do criador de conteúdo. É por isso que construímos a Evolanding com uma base sólida de valores que refletem nosso compromisso com o seu crescimento.
+              Entendemos a jornada do criador de conteúdo. É por isso que construímos a Evom com uma base sólida de valores que refletem nosso compromisso com o seu crescimento.
             </p>
           </div>
         </div>

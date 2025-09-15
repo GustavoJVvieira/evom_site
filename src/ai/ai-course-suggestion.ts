@@ -37,7 +37,7 @@ const prompt = ai.definePrompt({
   name: 'suggestCoursesPrompt',
   input: {schema: SuggestCoursesInputSchema},
   output: {schema: SuggestCoursesOutputSchema},
-  prompt: `Você é um especialista em criação de cursos online para a plataforma Evolanding. Sua tarefa é ajudar criadores de conteúdo a dar o primeiro passo no desenvolvimento de um novo curso, por meio de um chat. Responda sempre em português do Brasil.
+  prompt: `Você é um especialista em criação de cursos online para a plataforma Evom. Sua tarefa é ajudar criadores de conteúdo a dar o primeiro passo no desenvolvimento de um novo curso, por meio de um chat. Responda sempre em português do Brasil.
 
 Seu objetivo é extrair os interesses e objetivos do usuário para sugerir uma ideia de curso.
 

@@ -3,8 +3,8 @@ import { Toaster } from '@/components/ui/toaster';
 import './globals.css';
 
 export const metadata: Metadata = {
-  title: 'Evolanding',
-  description: 'Página de destino moderna para a plataforma de cursos Evoland',
+  title: 'Evom',
+  description: 'Página de destino moderna para a plataforma de cursos Evom',
 };
 
 export default function RootLayout({

@@ -8,12 +8,12 @@ import { PlusCircle } from "lucide-react";
 
 const faqs = [
   {
-    question: "O que é Evolanding?",
-    answer: "Evolanding é uma plataforma completa para criadores de conteúdo e influenciadores digitais transformarem seus conhecimentos em cursos online e negócios de sucesso. Nós fornecemos as ferramentas para criar, vender e gerenciar tudo em um só lugar.",
+    question: "O que é a Evom?",
+    answer: "Evom é uma plataforma completa para criadores de conteúdo e influenciadores digitais transformarem seus conhecimentos em cursos online e negócios de sucesso. Nós fornecemos as ferramentas para criar, vender e gerenciar tudo em um só lugar.",
   },
   {
     question: "Preciso de conhecimento técnico para usar a plataforma?",
-    answer: "Não! A Evolanding foi projetada para ser intuitiva e fácil de usar. Você pode criar um curso com aparência profissional sem precisar escrever uma única linha de código. Nossa IA também ajuda com sugestões e otimizações.",
+    answer: "Não! A Evom foi projetada para ser intuitiva e fácil de usar. Você pode criar um curso com aparência profissional sem precisar escrever uma única linha de código. Nossa IA também ajuda com sugestões e otimizações.",
   },
   {
     question: "Quais são as taxas da plataforma?",
@@ -21,7 +21,7 @@ const faqs = [
   },
   {
     question: "Eu mantenho os direitos sobre meu conteúdo?",
-    answer: "Sim, com certeza. Você mantém 100% da propriedade e dos direitos sobre todo o conteúdo que criar e publicar na Evolanding. A plataforma é apenas uma ferramenta para você construir seu império.",
+    answer: "Sim, com certeza. Você mantém 100% da propriedade e dos direitos sobre todo o conteúdo que criar e publicar na Evom. A plataforma é apenas uma ferramenta para você construir seu império.",
   },
   {
     question: "Como recebo o pagamento pelas minhas vendas?",

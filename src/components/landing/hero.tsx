@@ -19,7 +19,7 @@ export function Hero() {
               Transforme seu conhecimento em um negócio de sucesso.
             </h1>
             <p className="max-w-[700px] mx-auto text-muted-foreground md:text-xl">
-              Crie, venda e gerencie seus próprios cursos online de forma simples e profissional. Construa seu império digital na Evolanding.
+              Crie, venda e gerencie seus próprios cursos online de forma simples e profissional. Construa seu império digital na Evom.
             </p>
             <div className="flex flex-col gap-4 min-[400px]:flex-row justify-center">
               <Button size="lg" className="group">
