@@ -17,15 +17,15 @@ export function Hero() {
           <div className="flex flex-col justify-center space-y-4">
             <div className="space-y-4">
               <h1 className="font-headline text-4xl font-bold tracking-tighter sm:text-5xl xl:text-6xl/none">
-                Eleve seu Conteúdo. Conecte-se com seu Público.
+                Transforme seu conhecimento em um negócio de sucesso.
               </h1>
               <p className="max-w-[600px] text-muted-foreground md:text-xl">
-                A plataforma definitiva para influenciadores. Transforme seus vídeos em uma carreira de sucesso. Junte-se a criadores que estão redefinindo o futuro do conteúdo.
+                A plataforma definitiva para influenciadores e criadores de conteúdo. Crie, venda e gerencie seus próprios cursos online de forma simples e profissional.
               </p>
             </div>
             <div className="flex flex-col gap-2 min-[400px]:flex-row">
               <Button size="lg" className="group">
-                Comece a Criar <PlayCircle className="ml-2 h-5 w-5 transition-transform group-hover:scale-110" />
+                Comece a Criar Agora <PlayCircle className="ml-2 h-5 w-5 transition-transform group-hover:scale-110" />
               </Button>
               <Button variant="outline" size="lg">
                 Veja como Funciona

@@ -7,21 +7,33 @@ import { Input } from '@/components/ui/input';
 import { Label } from '@/components/ui/label';
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from '@/components/ui/select';
 import { Loader2, Wand2 } from 'lucide-react';
+import { suggestCourses, SuggestCoursesInput } from '@/ai/ai-course-suggestion';
 
 export function AICourseSuggestion() {
   const [loading, setLoading] = useState(false);
-  const [result, setResult] = useState<string | null>(null);
+  const [result, setResult] = useState<string[] | null>(null);
+  const [interests, setInterests] = useState('');
+  const [goal, setGoal] = useState('');
 
-  const handleSubmit = (event: React.FormEvent<HTMLFormElement>) => {
+  const handleSubmit = async (event: React.FormEvent<HTMLFormElement>) => {
     event.preventDefault();
     setLoading(true);
     setResult(null);
 
-    // Simulate AI call
-    setTimeout(() => {
-      setResult("Com base em seu interesse em 'marketing' e no objetivo de 'obter uma promoção', sugerimos nossos cursos 'Marketing Digital Avançado' e 'Estratégia de SEO'.");
+    const input: SuggestCoursesInput = {
+      interests: interests,
+      professionalGoals: goal,
+    };
+
+    try {
+      const response = await suggestCourses(input);
+      setResult(response.suggestedCourses);
+    } catch (error) {
+      console.error("Error fetching course suggestions:", error);
+      setResult(["Desculpe, não foi possível obter sugestões no momento."]);
+    } finally {
       setLoading(false);
-    }, 2000);
+    }
   };
 
   return (
@@ -32,28 +44,28 @@ export function AICourseSuggestion() {
             <div className="p-6 md:p-8">
               <CardHeader>
                 <Wand2 className="w-8 h-8 text-primary mb-2" />
-                <CardTitle className="font-headline text-2xl md:text-3xl">Não sabe por onde começar?</CardTitle>
+                <CardTitle className="font-headline text-2xl md:text-3xl">Sem ideias para o seu próximo curso?</CardTitle>
                 <CardDescription className="text-muted-foreground md:text-lg">
-                  Deixe nossa IA guiá-lo para o curso perfeito.
+                  Deixe nossa IA sugerir temas com alto potencial de engajamento.
                 </CardDescription>
               </CardHeader>
               <CardContent>
                 <form onSubmit={handleSubmit} className="space-y-4">
                   <div className="space-y-2">
-                    <Label htmlFor="interests">Seus interesses</Label>
-                    <Input id="interests" placeholder="ex: marketing, programação, design" />
+                    <Label htmlFor="interests">Seus nichos de interesse</Label>
+                    <Input id="interests" placeholder="ex: finanças, lifestyle, games" value={interests} onChange={(e) => setInterests(e.target.value)} />
                   </div>
                   <div className="space-y-2">
-                    <Label htmlFor="goal">Seu objetivo profissional</Label>
-                    <Select>
+                    <Label htmlFor="goal">Qual seu objetivo como criador?</Label>
+                    <Select onValueChange={setGoal} value={goal}>
                       <SelectTrigger id="goal">
                         <SelectValue placeholder="Selecione um objetivo" />
                       </SelectTrigger>
                       <SelectContent>
-                        <SelectItem value="new-career">Começar uma nova carreira</SelectItem>
-                        <SelectItem value="promotion">Obter uma promoção</SelectItem>
-                        <SelectItem value="new-skill">Aprender uma nova habilidade</SelectItem>
-                        <SelectItem value="hobby">Explorar um hobby</SelectItem>
+                        <SelectItem value="expandir-audiencia">Expandir minha audiência</SelectItem>
+                        <SelectItem value="monetizar-conhecimento">Monetizar meu conhecimento</SelectItem>
+                        <SelectItem value="criar-comunidade">Criar uma comunidade engajada</SelectItem>
+                        <SelectItem value="explorar-novo-nicho">Explorar um novo nicho</SelectItem>
                       </SelectContent>
                     </Select>
                   </div>
@@ -61,7 +73,7 @@ export function AICourseSuggestion() {
                     {loading ? (
                       <Loader2 className="mr-2 h-4 w-4 animate-spin" />
                     ) : (
-                      'Obter Sugestões'
+                      'Obter Sugestões de Curso'
                     )}
                   </Button>
                 </form>
@@ -70,9 +82,11 @@ export function AICourseSuggestion() {
             <div className="flex items-center justify-center p-6 md:p-8 bg-card rounded-r-lg">
               {loading && <Loader2 className="h-12 w-12 animate-spin text-primary" />}
               {result && (
-                <div className="text-center space-y-2">
-                  <h3 className="font-semibold">Nossa Recomendação:</h3>
-                  <p className="text-muted-foreground">{result}</p>
+                <div className="text-left space-y-2 w-full">
+                  <h3 className="font-semibold text-center">Nossas Recomendações:</h3>
+                  <ul className="list-disc list-inside text-muted-foreground space-y-1">
+                    {result.map((course, index) => <li key={index}>{course}</li>)}
+                  </ul>
                 </div>
               )}
               {!loading && !result && (

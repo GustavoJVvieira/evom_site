@@ -57,9 +57,9 @@ export function CourseListings() {
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
           <div className="space-y-2">
-            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Nossos Cursos em Destaque</h2>
+            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Inspire-se para o seu Próximo Curso</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
-              Explore nossa seleção de cursos de alta qualidade, projetados para ajudá-lo a alcançar seus objetivos.
+              Veja exemplos de cursos de sucesso criados em nossa plataforma. O próximo pode ser o seu.
             </p>
           </div>
         </div>
@@ -91,7 +91,7 @@ export function CourseListings() {
                 </CardContent>
                 <CardFooter className="p-6 pt-0 flex justify-between items-center">
                   <div className="text-2xl font-bold">{course.price}</div>
-                  <Button variant="outline">Inscreva-se Agora</Button>
+                  <Button variant="outline">Ver Detalhes</Button>
                 </CardFooter>
               </Card>
             );
