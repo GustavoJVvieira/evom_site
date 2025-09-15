@@ -1,5 +1,6 @@
 import { Button } from '@/components/ui/button';
 import { Zap } from 'lucide-react';
+import Link from 'next/link';
 
 export function Hero() {
 
@@ -22,11 +23,11 @@ export function Hero() {
               Crie, venda e gerencie seus próprios cursos online de forma simples e profissional. Construa seu império digital na Evom.
             </p>
             <div className="flex flex-col gap-4 min-[400px]:flex-row justify-center">
-              <Button size="lg" className="group">
-                Comece a Criar Agora <Zap className="ml-2 h-5 w-5 transition-transform group-hover:rotate-12" />
+              <Button size="lg" className="group" asChild>
+                <Link href="#contact">Comece a Criar Agora <Zap className="ml-2 h-5 w-5 transition-transform group-hover:rotate-12" /></Link>
               </Button>
-              <Button variant="outline" size="lg">
-                Veja como Funciona
+              <Button variant="outline" size="lg" asChild>
+                <Link href="#mission">Veja como Funciona</Link>
               </Button>
             </div>
           </div>
