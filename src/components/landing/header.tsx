@@ -8,14 +8,14 @@ import { Menu } from "lucide-react";
 
 export function Header() {
   const navLinks = [
-    { href: "#courses", label: "Cursos" },
-    { href: "#instructors", label: "Instrutores" },
+    { href: "#courses", label: "Inspiração" },
+    { href: "#instructors", label: "Criadores" },
     { href: "#faq", label: "FAQ" },
   ];
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-border/40 bg-background/95 backdrop-blur supports-[backdrop-filter]:bg-background/60">
-      <div className="container flex h-14 max-w-screen-2xl items-center justify-between">
+      <div className="container flex h-16 max-w-screen-2xl items-center justify-between">
         <Logo />
         
         <nav className="hidden md:flex items-center gap-6 text-sm font-medium">
@@ -23,16 +23,16 @@ export function Header() {
             <Link
               key={link.href}
               href={link.href}
-              className="text-muted-foreground transition-colors hover:text-foreground"
+              className="text-muted-foreground transition-colors hover:text-primary"
             >
               {link.label}
             </Link>
           ))}
         </nav>
 
-        <div className="hidden md:flex items-center gap-4">
+        <div className="hidden md:flex items-center gap-2">
           <Button variant="ghost">Entrar</Button>
-          <Button>Inscrever-se</Button>
+          <Button>Comece a Criar</Button>
         </div>
 
         <div className="md:hidden">
@@ -59,7 +59,7 @@ export function Header() {
                 </nav>
                 <div className="flex flex-col gap-4">
                     <Button variant="ghost">Entrar</Button>
-                    <Button>Inscrever-se</Button>
+                    <Button>Comece a Criar</Button>
                 </div>
               </div>
             </SheetContent>

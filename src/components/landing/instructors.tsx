@@ -8,21 +8,21 @@ const instructors = [
   {
     id: 1,
     name: 'Alex Johnson',
-    title: 'Estrategista de Marketing Líder',
+    title: 'Estrategista de Marketing',
     bio: 'Alex tem mais de 10 anos de experiência em marketing digital e ajudou várias empresas da Fortune 500 a escalar sua presença online.',
     imageId: 'instructor-1',
   },
   {
     id: 2,
     name: 'Maria Garcia',
-    title: 'Engenheira de Software Sênior',
+    title: 'Engenheira de Software',
     bio: 'Maria é uma desenvolvedora full-stack com paixão por ensinar. Ela é especialista em frameworks JavaScript e construiu aplicativos usados por milhões.',
     imageId: 'instructor-2',
   },
   {
     id: 3,
     name: 'David Chen',
-    title: 'Designer Principal no Studio G',
+    title: 'Designer Principal',
     bio: "O trabalho de David combina arte com princípios de design centrados no usuário. Ele liderou equipes de design para grandes empresas de tecnologia e startups.",
     imageId: 'instructor-3',
   },
@@ -30,13 +30,14 @@ const instructors = [
 
 export function Instructors() {
   return (
-    <section id="instructors" className="w-full py-12 md:py-24 lg:py-32">
+    <section id="instructors" className="w-full py-20 md:py-32">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center mb-12">
-          <div className="space-y-2">
-            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Aprenda com os Melhores</h2>
+          <div className="space-y-3">
+             <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Nossos Criadores</div>
+            <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Conheça os Especialistas</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed">
-              Nossos instrutores são líderes do setor com anos de experiência no mundo real.
+              Criadores que já estão transformando seu conhecimento em negócios de sucesso na nossa plataforma.
             </p>
           </div>
         </div>
@@ -44,8 +45,8 @@ export function Instructors() {
           {instructors.map((instructor) => {
             const image = PlaceHolderImages.find((img) => img.id === instructor.imageId);
             return (
-              <Card key={instructor.id} className="text-center overflow-hidden group">
-                <div className="relative h-56 bg-secondary">
+              <Card key={instructor.id} className="text-center overflow-hidden group border-transparent bg-secondary/50 transition-all hover:bg-secondary/80 hover:shadow-lg">
+                <div className="relative h-64 bg-secondary">
                   {image && (
                     <Image
                       src={image.imageUrl}
@@ -57,7 +58,7 @@ export function Instructors() {
                   )}
                 </div>
                 <CardContent className="p-6">
-                  <h3 className="text-xl font-bold">{instructor.name}</h3>
+                  <h3 className="text-xl font-bold font-headline">{instructor.name}</h3>
                   <p className="text-primary font-medium">{instructor.title}</p>
                   <p className="text-muted-foreground mt-2 text-sm">{instructor.bio}</p>
                   <div className="mt-4 flex justify-center gap-2">

@@ -53,21 +53,22 @@ const courses = [
 
 export function CourseListings() {
   return (
-    <section id="courses" className="w-full py-12 md:py-24 lg:py-32 bg-secondary">
+    <section id="courses" className="w-full py-20 md:py-32 bg-secondary/50">
       <div className="container px-4 md:px-6">
         <div className="flex flex-col items-center justify-center space-y-4 text-center">
-          <div className="space-y-2">
+          <div className="space-y-3">
+            <div className="inline-block rounded-lg bg-secondary px-3 py-1 text-sm">Exemplos</div>
             <h2 className="text-3xl font-bold tracking-tighter font-headline sm:text-5xl">Inspire-se para o seu Próximo Curso</h2>
             <p className="max-w-[900px] text-muted-foreground md:text-xl/relaxed lg:text-base/relaxed xl:text-xl/relaxed">
               Veja exemplos de cursos de sucesso criados em nossa plataforma. O próximo pode ser o seu.
             </p>
           </div>
         </div>
-        <div className="mx-auto grid grid-cols-1 gap-6 py-12 sm:grid-cols-2 md:gap-8 lg:grid-cols-3 xl:grid-cols-4">
+        <div className="mx-auto grid grid-cols-1 gap-6 py-12 sm:grid-cols-2 md:gap-8 lg:grid-cols-4">
           {courses.map((course) => {
             const image = PlaceHolderImages.find((img) => img.id === course.imageId);
             return (
-              <Card key={course.id} className="flex flex-col overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1">
+              <Card key={course.id} className="bg-background/50 backdrop-blur-sm flex flex-col overflow-hidden transition-all hover:shadow-lg hover:-translate-y-1 hover:shadow-primary/20">
                 {image && (
                   <CardHeader className="p-0">
                     <Image
@@ -81,9 +82,9 @@ export function CourseListings() {
                   </CardHeader>
                 )}
                 <CardContent className="flex-1 p-6">
-                  <CardTitle className="mb-2">{course.title}</CardTitle>
-                  <CardDescription className="mb-4">{course.description}</CardDescription>
-                  <div className="flex justify-between text-sm text-muted-foreground">
+                  <CardTitle className="mb-2 font-headline text-xl">{course.title}</CardTitle>
+                  <CardDescription className="mb-4 text-base">{course.description}</CardDescription>
+                  <div className="flex justify-between text-sm text-muted-foreground pt-2 border-t">
                     <div className="flex items-center gap-1"><BookOpen className="w-4 h-4"/> {course.lessons} Lições</div>
                     <div className="flex items-center gap-1"><Users className="w-4 h-4"/> {course.students.toLocaleString()}</div>
                     <div className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400"/> {course.rating}</div>
@@ -91,7 +92,7 @@ export function CourseListings() {
                 </CardContent>
                 <CardFooter className="p-6 pt-0 flex justify-between items-center">
                   <div className="text-2xl font-bold">{course.price}</div>
-                  <Button variant="outline">Ver Detalhes</Button>
+                  <Button>Ver Detalhes</Button>
                 </CardFooter>
               </Card>
             );
